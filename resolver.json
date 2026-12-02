@@ -423,6 +423,9 @@
     },
     "rune": {
       "url": "github.com/azurite-bedrock/regolith-filters"
+    },
+    "schema_validate": {
+      "url": "github.com/r4isen1920/regolith-filters"
     }
   }
 }
