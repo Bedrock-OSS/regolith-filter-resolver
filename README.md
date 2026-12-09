@@ -39,6 +39,7 @@ This list contains filters created by the community.
 | [tetanus](https://github.com/akashic-records-of-the-abyss/rusted-filters/tree/HEAD/tetanus) | akashic-records-of-the-abyss | This is the main filter dispatcher for the rusted collection of filters |
 | [addon_packer](https://github.com/Alien-Edds/regolith-filters/tree/HEAD/addon_packer) | Alien-Edds | Puts multiple packs together. |
 | [cache_pack](https://github.com/Alien-Edds/regolith-filters/tree/HEAD/cache_pack) | Alien-Edds | Caches the packs to be able to load them in the future. |
+| [file_merger](https://github.com/Alien-Edds/regolith-filters/tree/HEAD/file_merger) | Alien-Edds | Merge json and lang files together via matching folders. |
 | [image_duplicator](https://github.com/Alien-Edds/regolith-filters/tree/HEAD/image_duplicator) | Alien-Edds | Duplicates images as many times as needed. |
 | [image_merge](https://github.com/Alien-Edds/regolith-filters/tree/HEAD/image_merge) | Alien-Edds | Merges images. |
 | [image_tint](https://github.com/Alien-Edds/regolith-filters/tree/HEAD/image_tint) | Alien-Edds | Tints images. |
@@ -110,6 +111,7 @@ This list contains filters created by the community.
 | [whisk](https://github.com/MCDevKit/regolith-library/tree/HEAD/whisk) | MCDevKit | Copies contents of a GitHub repo into current addon. |
 | [digger](https://github.com/MedicalJewel105/regolilters/tree/HEAD/digger) | MedicalJewel105 | Simple filter that adds vanilla (and custom) blocks to your tools in 1.16.100+ version. |
 | [item_scale](https://github.com/MedicalJewel105/regolilters/tree/HEAD/item_scale) | MedicalJewel105 | Generates render offsets for 1.16.100+ items with textures bigger than 16x16. |
+| [bake_ik](https://github.com/Nusiq/regolith-filters/tree/HEAD/bake_ik) | Nusiq | Bakes Bedrock Molang inverse kinematics (IK) animations and controllers from .ik.json configs. |
 | [custom_project](https://github.com/Nusiq/regolith-filters/tree/HEAD/custom_project) | Nusiq | A filter to organize your project files based on their extensions. |
 | [debug_say_function_name](https://github.com/Nusiq/regolith-filters/tree/HEAD/debug_say_function_name) | Nusiq | A tool for adding debug 'tellraw' commands to your *.mcfunction files. |
 | [json_template](https://github.com/Nusiq/regolith-filters/tree/HEAD/json_template) | Nusiq | JSON templating tool based on special strings with Python syntax. |
