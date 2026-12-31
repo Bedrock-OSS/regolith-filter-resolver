@@ -432,6 +432,9 @@
     },
     "file_merger": {
       "url": "github.com/Alien-Edds/regolith-filters"
+    },
+    "molang_import": {
+      "url": "github.com/thePixelmancer/regolith-filters"
     }
   }
 }

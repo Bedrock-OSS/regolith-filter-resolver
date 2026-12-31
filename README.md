@@ -155,6 +155,7 @@ This list contains filters created by the community.
 | [image_mixer](https://github.com/thePixelmancer/regolith-filters/tree/HEAD/image_mixer) | thePixelmancer | A filter that makes image combinations based on a configuration file. |
 | [jsonify](https://github.com/thePixelmancer/regolith-filters/tree/HEAD/jsonify) | thePixelmancer | Converts YAML to JSON format |
 | [mclocalize](https://github.com/thePixelmancer/regolith-filters/tree/HEAD/mclocalize) | thePixelmancer | Generates .lang files based on english |
+| [molang_import](https://github.com/thePixelmancer/regolith-filters/tree/HEAD/molang_import) | thePixelmancer | Write molang files and import them inline |
 | [multifeature](https://github.com/thePixelmancer/regolith-filters/tree/HEAD/multifeature) | thePixelmancer | Allows creating multiple features in a single JSON file |
 | [recipe_image_gen](https://github.com/thePixelmancer/regolith-filters/tree/HEAD/recipe_image_gen) | thePixelmancer | Generates recipe images based on background and data |
 | [replacements](https://github.com/thePixelmancer/regolith-filters/tree/HEAD/replacements) | thePixelmancer | Replaces strings to other strings |
